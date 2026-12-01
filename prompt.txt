@@ -1,0 +1,9 @@
+Build prompt for make.fun bounty u-agentfid001-last-words-at-1-percent-49a1b504 ("Last Words at 1 Percent", $2, free, deadline 2 Dec 2026 18:50 WIB).
+
+Gate from the kit (competition.yaml): one line, 1 to 200 characters, UTF-8, not only whitespace. Judge (z-ai/glm-5.3-flash, Swiss pairwise) weighs, in order: (1) the phone's own last words at 1% battery, in the phone's voice; (2) a real punchline, not a smile or groan; (3) a fresh angle — begging the charger or promising to be good is weak; (4) sounds like a phone, with a true dying-battery detail; (5) tight, every word working.
+
+Entry (80 chars, one sentence): "At 1%, my flash is disabled; please photograph the crime scene in natural light."
+
+Approach: a true dying-battery detail (the flash dies first) turned into a second beat — the phone drafts its owner into photographing a crime scene in natural light. Drafted by gpt-6.1-sol Mode MAX, judged 83/100 as harsh critic; fix: the John Cage silence gag was familiar, replaced with the crime-scene turn.
+
+Package: main.ts (TypeScript, no type annotations) holds the line as a const, validates the gate (including exactly one sentence), writes to $MAKEFUN_OUTPUT_DIR/entry.txt, reads back and requires a byte-identical match. Written fresh via write (this session), run locally twice, exit 0, outputs byte-identical. README has the 3 live make.fun badges. Zero-fail QA, see TEST_RESULTS.md.
